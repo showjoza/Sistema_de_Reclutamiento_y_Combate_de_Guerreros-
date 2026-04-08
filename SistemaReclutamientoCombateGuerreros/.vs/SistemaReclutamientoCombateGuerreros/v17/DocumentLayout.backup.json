@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{194A68F9-854E-4CC9-BD85-99A86ED2047B}|SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros.vcxproj|C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\Warrior.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{194A68F9-854E-4CC9-BD85-99A86ED2047B}|SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros.vcxproj|solutionrelative:SistemaReclutamientoCombateGuerreros\\Warrior.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{194A68F9-854E-4CC9-BD85-99A86ED2047B}|SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros.vcxproj|C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\Squad.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{194A68F9-854E-4CC9-BD85-99A86ED2047B}|SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros.vcxproj|solutionrelative:SistemaReclutamientoCombateGuerreros\\Squad.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{194A68F9-854E-4CC9-BD85-99A86ED2047B}|SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros.vcxproj|C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\Squad.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{194A68F9-854E-4CC9-BD85-99A86ED2047B}|SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros.vcxproj|solutionrelative:SistemaReclutamientoCombateGuerreros\\Squad.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{194A68F9-854E-4CC9-BD85-99A86ED2047B}|SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros.vcxproj|C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\Skill.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{194A68F9-854E-4CC9-BD85-99A86ED2047B}|SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros.vcxproj|solutionrelative:SistemaReclutamientoCombateGuerreros\\Skill.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{194A68F9-854E-4CC9-BD85-99A86ED2047B}|SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros.vcxproj|C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{194A68F9-854E-4CC9-BD85-99A86ED2047B}|SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros.vcxproj|solutionrelative:SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{194A68F9-854E-4CC9-BD85-99A86ED2047B}|SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros.vcxproj|C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\Skill.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{194A68F9-854E-4CC9-BD85-99A86ED2047B}|SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros.vcxproj|solutionrelative:SistemaReclutamientoCombateGuerreros\\Skill.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{194A68F9-854E-4CC9-BD85-99A86ED2047B}|SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros.vcxproj|C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\Warrior.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{194A68F9-854E-4CC9-BD85-99A86ED2047B}|SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros.vcxproj|solutionrelative:SistemaReclutamientoCombateGuerreros\\Warrior.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Warrior.h",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\Warrior.h",
+              "RelativeDocumentMoniker": "SistemaReclutamientoCombateGuerreros\\Warrior.h",
+              "ToolTip": "C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\Warrior.h",
+              "RelativeToolTip": "SistemaReclutamientoCombateGuerreros\\Warrior.h",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-25T20:12:03.23Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Skill.h",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\Skill.h",
+              "RelativeDocumentMoniker": "SistemaReclutamientoCombateGuerreros\\Skill.h",
+              "ToolTip": "C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\Skill.h",
+              "RelativeToolTip": "SistemaReclutamientoCombateGuerreros\\Skill.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-25T19:45:09.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SistemaReclutamientoCombateGuerreros.cpp",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros.cpp",
+              "RelativeDocumentMoniker": "SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros.cpp",
+              "ToolTip": "C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros.cpp",
+              "RelativeToolTip": "SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros.cpp",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-25T19:43:29.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Squad.cpp",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\Squad.cpp",
+              "RelativeDocumentMoniker": "SistemaReclutamientoCombateGuerreros\\Squad.cpp",
+              "ToolTip": "C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\Squad.cpp",
+              "RelativeToolTip": "SistemaReclutamientoCombateGuerreros\\Squad.cpp",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAFsAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-05T20:49:16.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Squad.h",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\Squad.h",
+              "RelativeDocumentMoniker": "SistemaReclutamientoCombateGuerreros\\Squad.h",
+              "ToolTip": "C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\Squad.h",
+              "RelativeToolTip": "SistemaReclutamientoCombateGuerreros\\Squad.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-25T20:12:42.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Warrior.cpp",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\Warrior.cpp",
+              "RelativeDocumentMoniker": "SistemaReclutamientoCombateGuerreros\\Warrior.cpp",
+              "ToolTip": "C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\Warrior.cpp",
+              "RelativeToolTip": "SistemaReclutamientoCombateGuerreros\\Warrior.cpp",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAiwH8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-25T21:22:03.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Skill.cpp",
+              "DocumentMoniker": "C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\Skill.cpp",
+              "RelativeDocumentMoniker": "SistemaReclutamientoCombateGuerreros\\Skill.cpp",
+              "ToolTip": "C:\\Users\\minis\\Documents\\Sistema_de_Reclutamiento_y_Combate_de_Guerreros-\\SistemaReclutamientoCombateGuerreros\\SistemaReclutamientoCombateGuerreros\\Skill.cpp",
+              "RelativeToolTip": "SistemaReclutamientoCombateGuerreros\\Skill.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-25T20:08:59.691Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
